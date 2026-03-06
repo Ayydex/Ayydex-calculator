@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="Index.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <div class="calculator">
+
+      <div class="display">
+        <input type="text" class="main-screen" placeholder="0" disabled >
+
+        <div class="quad_screen" style="display: none;">
+          <input type="text" class="active_quad" placeholder="a" disabled/>
+          <input type="text" placeholder="b" disabled/>
+          <input type="text" placeholder="c" disabled/>
+        </div>
+      </div>
+
+      <div class="buttons">
+        <!-- TOP ROW -->
+        <button type="button" class="op clear">AC</button>
+        <button type="button" class="op quad">QUAD</button>
+        <button type="button" class="op del">DEL</button>
+        <button type="button" class="op sign">+</button>
+
+        <!-- ROW 2 -->
+        <button type="button" class="number">1</button>
+        <button type="button" class="number">2</button>
+        <button type="button" class="number">3</button>
+        <button type="button" class="op sign">×</button>
+
+        <!-- ROW 3 -->
+        <button type="button" class="number">4</button>
+        <button type="button" class="number">5</button>
+        <button type="button" class="number">6</button>
+        <button type="button" class="op sign">-</button>
+
+        <!-- ROW 4 -->
+        <button type="button" class="number">7</button>
+        <button type="button" class="number">8</button>
+        <button type="button" class="number">9</button>
+        <button type="button" class="op sign">÷</button>
+
+        <!-- LAST ROW -->
+        <button type="button" class="number">.</button>
+        <button type="button" class="number">0</button>
+        <button type="button"class="active-quad-screen">b</button>
+        <button type="button" class="op equal">=</button>
+      </div>
+    </div>
+  </body>
+</html>
